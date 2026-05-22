@@ -66,7 +66,7 @@ def analyze_video(video_path):
 
                 center_x = x + w // 2
                 center_y = y + h // 2
-                threshold = 5
+                threshold = 25
 
                 # TOP WALL
                 if y <= threshold:

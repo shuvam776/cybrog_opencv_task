@@ -13,10 +13,6 @@ def analyze_arena(input_image):
         print("Error loading image.")
         return {}
 
-    # ==========================================
-    # INITIALIZE OUTPUT
-    # ==========================================
-
     result = {
         "arena_size": None,
         "start": None,
@@ -44,7 +40,6 @@ def analyze_arena(input_image):
     cell_width = grid_w // arena_size
     cell_height = grid_h // arena_size
 
-    # 3. Define color HSV ranges (fully distinct, no overlaps)
     color_ranges = {
         "DANGER": [
             (np.array([0, 100, 100]), np.array([10, 255, 255])),
@@ -67,9 +62,6 @@ def analyze_arena(input_image):
         ]
     }
 
-    # ==========================================
-    # LOOP THROUGH EACH CELL
-    # ==========================================
 
     for row in range(arena_size):
         for col in range(arena_size):
